@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <style>
+        body{
+            background-color:burlywood;
+        }
+        .link{
+            display: flex;
+            margin: 10px;
+            background-color: white;
+            
+            gap:20px;
+        
+        }
+        a{
+            text-decoration: none;
+            color:red;
+        }
+        img{
+        margin-bottom: -500px;
+        }
+        .paragraphfortom{
+            height: 250px;
+            width: 200px;
+            border: 1px solid black;
+            margin-left:300px;
+            margin-top:200px;
+            text-align: justify;
+            background-color:black;
+            color: white;
+        }
+        .paragraphforjerry{
+            height: 250px;
+            width: 200px;
+            border: 1px solid black;
+            margin-left: 600px;
+            margin-top: -250px;
+            text-align: justify;
+            background-color:black;
+            color: white;
+        }
+        .T{
+            text-align: center;
+            color:darkmagenta;
+            
+        }
+        .feedback{
+            margin-left: 1000px;
+            margin-top: 200px;
+        }
+       .child{
+        background-color: yellow;
+        position: absolute;
+        visibility: hidden;
+       }
+       .box:hover .child{
+        visibility: visible;
+        transition-delay: 1s;
+       }
+        
+    </style>
+</head>
+<body>
+    <div class="link">
+    <a href="">Home</a>
+    <div class="box">
+      <a href="">About</a>  
+        <p class="child">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laborum reprehenderit ear
+            um, qui, unde maxime ducimus consectetur delectus nesciunt quam temporibus dolorem maiores magnam sunt necessitatibus aliquid r
+            em fugiat repellendus deleniti
+             deserunt nobis voluptates autem praesentium? Unde sit, aut perspiciatis cum debitis velit error totam suscipit ut. Distinctio, rem, voluptates sequi delectus tempora
+              praesentium necessitatibus quae illo dignissimos in, cum dolore fugiat tempore ad quaerat nostrum assumenda minus reiciendis amet id? Impedit consequat
+            ur neque fuga temporibus quia quaerat earum, ullam, alias voluptates cum aut tempora ea facilis maxime a non qui quidem accusamus assumenda libero autem? Obcaecati recusandae n
+            on asperiores saepe?
+
+        </p>
+    </div>
+    
+    <a href="">Service</a>
+    <a href="../Html/contact.html">Contact</a>
+    </div> 
+    
+       
+    <div class="Photo">
+        <img src="../Media/tom and jerry.jpg" height="400px" width="200px"/>
+    </div>
+    <div class="paragraphfortom">
+        <p class="T">Tom</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Distinctio neque voluptates numquam illum, nesciunt error minus reprehenderit harum, laborum laboriosam animi dolor, expedita blanditiis? Accusamus hic impedit reiciendis soluta autem!</p>
+        </div>
+        <div class="paragraphforjerry">
+        <p class="T">Jerry</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Distinctio neque voluptates numquam illum, nesciunt error minus reprehenderit harum, laborum laboriosam animi dolor, expedita blanditiis? Accusamus hic impedit reiciendis soluta autem!</p>
+        </div>
+        <form class="feedback">
+            <label>Feedback</label>
+        <textarea name="feedback" rows="5" cols="30" placeholder="Enter your Feedback"></textarea>
+        </form>
+        
+</body>
+</html>

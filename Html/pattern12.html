@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        for(row=0;row<9;row++){
+            for(col=0;col<9;col++){
+                if((row==4)||(col==4)||(row==1 && col==3)||(row==1 && col==5)
+            ||(row==7 && col==3)||(row==7 && col==5)
+        ||(row==2 && col==2)||(row==2 && col==6)||
+    (row==2 && col==3)||(row==2 && col==5)
+|| (row==6 && col==3)||(row==6 && col==5)||(row==6 && col==2)||(row==6 && col==6)||
+ (row==3 && col==2)||(row==3 && col==1)||(row==3 && col==3)||(row==3 && col==6)||(row==3 && col==7)||(row==3 && col==5)||
+ (row==5 && col==2)||(row==5 && col==1)||(row==5 && col==3)||(row==5 && col==6)||(row==5 && col==7)||(row==5 && col==5)){
+                    document.write("*")
+                }
+                else{
+                    document.write("&nbsp&nbsp")
+                }
+            }
+            document.write("<br/>")
+        }
+    </script>
+</body>
+</html>

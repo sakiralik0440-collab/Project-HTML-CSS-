@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Fetch API</h2>
+    <div id="sakir"> </div>
+    <script>
+        async function fetchapi() {
+            let api=await fetch("https://jsonplaceholder.typicode.com/todos")
+            let apiData=await api.json();
+            console.log(apiData);
+            let result=""
+            for(i=0;i<apiData.length;i++){
+               result+=`<h2> USERID:${apiData[i]['userId']}<br/>
+                TITLE:${apiData[i]['title']}<h2>`
+            }
+            document.getElementById("sakir").innerHTML=result;
+        }
+        fetchapi()
+    </script>
+</body>
+</html>

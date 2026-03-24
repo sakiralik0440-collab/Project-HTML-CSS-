@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Css/contact.css">
+    <title>Document</title>
+</head>
+<body>
+     <div class="contact-container">
+        <h2>Contact Us</h2>
+        
+        <form name="loginform" onsubmit="return validsearch()" method="post">
+            <label>Fullname:</label><br/>
+            <input type="text" id="Fullname" placeholder="Enter Your Fullame"/>
+            <span id="nameerror"></span><br/>
+            <label>DOB:</label><br/>
+            <input type="date" id="dob" placeholder="Enter Your Birthdate"/>
+            <span id="Doberror"></span><br/>
+            
+
+            <label>Email:</label><br/>
+            <input type="text" id="emailerror" placeholder="Enter Your Email Address"/>
+            <span id="Emailerror"></span><br/>
+            <label>Password:</label><br/>
+            <input type="password" id="passerror" placeholder="Enter Your Password"/>
+            <span id="Passerror"></span><br/>
+            <label>Mobile No.</label><br/>
+            <input type="tel"  id="telerror" placeholder="Enter Your Mobile No."/>
+            <span id="Telerror"></span><br/>
+            <button type="submit">SUBMIT</button>
+        </form>
+     </div>
+
+     <script>
+        function validsearch(){
+         var fn=document.forms['loginform']['Fullname'].value
+         var Dob=document.forms['loginform']['dob'].value
+         var ema=document.forms['loginform']['emailerror'].value
+         var find=ema.search("@")
+         var preindex=ema.search("@")-1
+         var postindex=ema.search("@")+1
+         var pass=document.forms['loginform']['passerror'].value
+         var mob=document.forms['loginform']['telerror'].value
+         
+         
+         
+         console.log(fn);
+         if(fn==""){
+            document.getElementById('nameerror').innerHTML="Please Provide Fullname"
+            return false
+         }
+         else if(Dob=""){
+           document.getElementById('Doberror').innerHTML="Please Provide DOB"
+           return false
+         }
+         else if(ema==-1){
+            document.getElementById('Emailerror').innerHTML="Please Provide Valid Emailaddress"
+            return false
+         }
+         else if(preindex<=-0){
+            document.getElementById('Emailerror').innerHTML="Please Provide Valid Emailaddress"
+            return false
+         }
+         // else if(postindex>=1){
+         //    document.getElementById('Emailerror').innerHTML="Please Provide Valid Emailaddress"
+         //    return false
+         // }
+         else if(pass==""){
+            document.getElementById('Passerror').innerHTML="Please provide valid password"
+            return false
+         }
+         else if(mob==""){
+            document.getElementById('Telerror').innerHTML="Please Provide valid Mobile No."
+            return false
+         }
+        }
+     </script>
+</body>
+</html>
